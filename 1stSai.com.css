@@ -1,0 +1,278 @@
+body,html{
+    height: 100%;
+    margin:0;
+    padding: 0;
+}
+.parallax1Image{
+background-image: url("https://marketplace.canva.com/EAE20cqkVTg/1/0/1600w/canva-yellow-sunflower-desktop-wallpaper-UdaIAfRXeDg.jpg");
+height: 900px;
+background-position: center;
+background-repeat:no-repeat;
+background-size:cover;
+background-attachment: fixed;
+margin: 0;
+image-rendering: pixelated; 
+
+}
+.parallax1Image h2{
+    margin:0;
+}
+
+@font-face {
+    font-family: welcome;
+    src: url("fonts/Welcome.ttf");
+   
+}
+
+@font-face {
+    font-family: Narnia;
+    src: url("fonts/Narnia.ttf");
+}
+@font-face {
+    font-family:Nova;
+    src: url("fonts/Nova.ttf");
+}
+
+
+.text{
+background-color: rgba(0, 0, 0, 0.33); /* Black w/opacity/see-through */
+  color: white;
+  font-size: 120px;
+  border: 3px solid #f1f1f1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 80%;
+  padding: 20px;
+  text-align: center;
+  font-family: welcome
+  ;
+}
+.quotes{
+    position: relative;
+    background-color: #fbdd9d;
+    border:Solid #4A3728;
+    height: 150px;
+    font-size: 40px;
+    text-align: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom:5%;
+    font-family:Nova
+}
+.parallax2Image{
+background-image: url("img/Quotes1.png");
+height: 500px;
+background-position: center;
+background-repeat:no-repeat;
+background-size:cover;
+background-attachment: fixed;
+margin: 0;
+image-rendering: pixelated; 
+
+}
+.quotes2{
+    background-color: #000000;
+    color: #f1f1f1;
+    border: solid #9A7B4F;
+    height: 150px;
+    font-size: 40px;
+    text-align: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom:5%;
+    font-family:Nova
+}
+.parallax3Image{
+    background-image: url("img/music.jpg");
+    height: 500px;
+    background-position: center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+    margin: 0;
+    image-rendering: pixelated; 
+    }
+    .quotes3{
+        background-color: #d6b4fc;
+        border: solid white;
+        color: black;
+        height: 150px;
+        font-size: 40px;
+        text-align: center;
+        padding-left: 10%;
+        padding-right: 10%;
+        padding-bottom:5%;
+        font-family:Nova
+    }
+ .parallax4Image{
+   background-image: url("img/flowerBg.png");
+    height:741px;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+    position: relative;
+    max-width: 100%;
+    
+ }
+ .lastQuotes{
+    background-color: rgba(0, 0, 0, 0.33); /* Black w/opacity/see-through */
+    font-size: 100px;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    margin-left: 50px;
+    font-family: welcome;
+    position: absolute;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #f1f1f1;
+ }
+ .title a {
+  
+   font-size: 70px;
+    text-decoration: none;
+     font-family: Narnia;
+   
+     position: absolute;
+     color: rgb(4, 105, 4);
+     
+            
+ }
+
+ .container{
+    position: relative;
+    width: 100px;
+
+ }
+    #sideNav a{
+        position:absolute;
+        left: -190px;
+        transition:0.3s;
+        padding:15px;
+        width:200px;
+        text-decoration:none;
+        color:white;
+        border-radius:0 5px 5px 0;
+        font-family: Nova;
+        font-weight: bolder;
+    }
+    #sideNav a:hover{
+        left:0;
+    }
+    #home{
+        top: 130px;
+        background-color:#ff9aa2;
+        border: solid 5px white;
+
+    }
+    #aboutMe{
+        top:200px;
+        background-color:#ffb7b3;
+        border: solid 5px white;
+    }
+    
+
+    #educationalAchievements{
+        top:270px ;
+        background-color:#ffdac1;
+        border: solid 5px white;
+
+    }
+
+    #sportsAchievements{
+        top:380px ;
+        background-color:#c9e4de;
+        border: solid 5px white;
+ 
+    }
+
+    #projectsOnGithub{
+        top:450px ;
+        background-color:#b5ead7;
+        border: solid 5px white;
+   
+    }
+    #contactMe{
+        top:520px ;
+        background-color:#c7ceea;
+        border: solid 5px white;
+ 
+    }
+   #summary{
+    top:590px ;
+    background-color:#f49dd7;
+    border: solid 5px white;
+
+   }
+
+    @media screen and (max-width: 768px) {
+        .text {
+            font-size: 60px;
+            width: 90%;
+        }
+    
+        .quotes, .quotes2, .quotes3 {
+            font-size: 30px;
+        }
+    
+        .title a {
+            font-size: 50px;
+            
+        }
+       
+        
+        .lastQuotes{
+            font-size: 60px;
+            width: auto;
+        }
+        
+        
+    }
+    
+    @media screen and (max-width: 480px) {
+        .text {
+            font-size: 40px;
+        }
+    
+        .quotes, .quotes2, .quotes3 {
+            font-size: 25px;
+        }
+    
+        .title a {
+            font-size: 40px;
+           
+           
+        }
+        .lastQuotes{
+            font-size: 40px;
+            width: auto;
+        }
+    }
+      
+    
+    @media screen and (max-width: 320px) {
+        .text  {
+            font-size: 30px;
+        }
+    
+        .quotes, .quotes2, .quotes3 {
+            font-size: 20px;
+        }
+    
+        .title a {
+            font-size: 30px;
+            
+        }
+        .lastQuotes{
+            font-size: 20px;
+            width: auto;
+        }
+        
+    }
+
+   

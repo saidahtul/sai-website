@@ -1,0 +1,194 @@
+body,html{
+    height: 100%;
+    margin:0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: welcome;
+    src: url("fonts/Welcome.ttf");
+   
+}
+
+@font-face {
+    font-family: Narnia;
+    src: url("fonts/Narnia.ttf");
+}
+@font-face {
+    font-family:Nova;
+    src: url("fonts/Nova.ttf");
+}
+@font-face {
+    font-family: Enchanted;
+    src: url("fonts/enchanted.ttf");
+}
+ .title a {
+  
+   font-size: 70px;
+    text-decoration: none;
+     font-family: Narnia;
+     
+     position: absolute;
+     color: rgb(4, 105, 4);
+     
+            
+ }
+ .background1{
+    background-image: url("img/Flowerbg3.png");
+    height: 800px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    image-rendering: pixelated;
+ }
+ .background2{
+    background-image: url("img/Flowerbg3.png");
+    height:fit-content;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    image-rendering: pixelated;
+ }
+ 
+ .firstBox {
+    background-color: rgba(199, 146, 242, 0.377);
+    top: 40%;
+    left: 50%;
+    right: 50%;
+    font-size: 90px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border: 3px solid rgb(255, 255, 255);
+    width: 70%;
+    height: fit-content;
+    text-align: center;
+    word-wrap: break-word;
+    font-family: Enchanted;
+}
+.textBox2{
+    position: relative;
+    background-color: rgb(222, 237, 255);
+    border: 3px solid white;
+    font-size: 90px;
+    text-align: center;
+    font-family: Welcome;
+
+}
+ .titleForAchievements{
+          font-size:40px;
+        }
+
+
+       .tableAchievements{
+        position: relative;
+        border-collapse: collapse;
+        width: 80%;
+        top: 10%;
+        left: 20%;
+
+
+       }
+       .tableAchievements th,td{
+        text-align: center;
+        padding: 30px;
+        font-weight: bolder;
+       }
+       .tableAchievements tr:nth-child(even){
+        background-color:pink
+       }
+       .tableAchievements tr:nth-child(odd){
+        background-color:rgba(255, 255, 255, 0.596)
+       }
+
+
+
+
+    #sideNav a{
+        position:fixed;
+        left: -190px;
+        transition:0.3s;
+        padding:15px;
+        width:200px;
+        text-decoration:none;
+        color:white;
+        border-radius:0 5px 5px 0;
+        font-family: Nova;
+        font-weight: bolder;
+        z-index: 2;
+    }
+    #sideNav a:hover{
+        left:0;
+    }
+    #home{
+        top: 130px;
+        background-color:#ff9aa2;
+        border: solid 5px white;
+
+    }
+    #aboutMe{
+        top:200px;
+        background-color:#ffb7b3;
+        border: solid 5px white;
+    }
+    
+
+    #educationalAchievements{
+        top:270px ;
+        background-color:#ffdac1;
+        border: solid 5px white;
+
+    }
+
+    #sportsAchievements{
+        top:380px ;
+        background-color:#c9e4de;
+        border: solid 5px white;
+ 
+    }
+
+    #projectsOnGithub{
+        top:450px ;
+        background-color:#b5ead7;
+        border: solid 5px white;
+   
+    }
+    #contactMe{
+        top:520px ;
+        background-color:#c7ceea;
+        border: solid 5px white;
+ 
+    }
+    #summary{
+        top:590px ;
+        background-color:#f49dd7;
+        border: solid 5px white;
+    
+       }
+   
+
+    @media screen and (max-width: 768px) {
+        .title a {
+            font-size: 50px;
+            
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        .title a {
+            font-size: 40px;
+         
+    }
+}
+      
+    
+    @media screen and (max-width: 320px) {
+
+        .title a {
+            font-size: 30px;
+   
+        }
+    }

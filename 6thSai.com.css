@@ -1,0 +1,165 @@
+body,html{
+    height: 100%;
+    margin:0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: welcome;
+    src: url("fonts/Welcome.ttf");
+   
+}
+
+@font-face {
+    font-family: Narnia;
+    src: url("fonts/Narnia.ttf");
+}
+@font-face {
+    font-family:Nova;
+    src: url("fonts/Nova.ttf");
+}
+ .title a {
+  
+   font-size: 70px;
+    text-decoration: none;
+     font-family: Narnia;
+     position: absolute;
+     color: rgb(4, 105, 4);
+     
+            
+ }
+ .titleForContact{
+    background-color: #ff9bc19e;
+    top: 50%;
+    left: 50%;
+    right: 50%;
+    font-size: 120px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border: 3px solid black;
+    width: 70%;
+    height: fit-content;
+    text-align: center;
+
+ }
+ .center {
+    text-align: center;
+    margin-left: 200px;
+    margin-top: 50px;
+    font-size: 20px;
+}
+.center2{
+    text-align: center;
+    margin-left: 30%;
+    margin-top: 50px;
+    font-size: 20px;
+    position: absolute;
+}
+ .bgimg{
+    background-image: url("img/Flwbg5.png");
+    height: 1600px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    image-rendering: pixelated;
+  
+ }
+ .pics {
+    display:flex;
+    justify-content: center;
+    align-items: flex-start; /* Align items to the top */
+}
+
+ .pic{
+    padding-top: 40%;
+    
+   }
+   .pic2{
+    padding-top: 33%;
+   }
+ 
+
+    #sideNav a{
+        position:fixed;
+        left: -190px;
+        transition:0.3s;
+        padding:15px;
+        width:200px;
+        text-decoration:none;
+        color:white;
+        border-radius:0 5px 5px 0;
+        font-family: Nova;
+        font-weight: bolder;
+        z-index: 2;
+    }
+    #sideNav a:hover{
+        left:0;
+    }
+    #home{
+        top: 130px;
+        background-color:#ff9aa2;
+        border: solid 5px white;
+
+    }
+    #aboutMe{
+        top:200px;
+        background-color:#ffb7b3;
+        border: solid 5px white;
+    }
+    
+
+    #educationalAchievements{
+        top:270px ;
+        background-color:#ffdac1;
+        border: solid 5px white;
+
+    }
+
+    #sportsAchievements{
+        top:380px ;
+        background-color:#c9e4de;
+        border: solid 5px white;
+ 
+    }
+
+    #projectsOnGithub{
+        top:450px ;
+        background-color:#b5ead7;
+        border: solid 5px white;
+   
+    }
+    #contactMe{
+        top:520px ;
+        background-color:#c7ceea;
+        border: solid 5px white;
+ 
+    }
+    #summary{
+        top:590px ;
+        background-color:#f49dd7;
+        border: solid 5px white;
+    
+       }
+
+    @media screen and (max-width: 768px) {
+        .title a {
+            font-size: 50px;
+        }
+        .titleForContact{
+        font-size: 30px;
+        top: 20%;
+        }
+        
+    }
+    
+    @media screen and (max-width: 480px) {
+        .title a {
+            font-size: 40px;
+         
+    }
+}
+      
+    
+  

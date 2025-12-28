@@ -1,0 +1,237 @@
+body,html{
+    height: 100%;
+    margin:0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: welcome;
+    src: url("fonts/Welcome.ttf");
+   
+}
+
+@font-face {
+    font-family: Narnia;
+    src: url("fonts/Narnia.ttf");
+}
+@font-face {
+    font-family:Nova;
+    src: url("fonts/Nova.ttf");
+}
+
+@font-face {
+    font-family: Signatra;
+    src: url(fonts/Signatra.ttf);
+}
+ .title a {
+  
+   font-size: 70px;
+    text-decoration: none;
+     font-family: Narnia;
+     position: absolute;
+     color: rgb(4, 105, 4);
+     
+            
+ }
+
+ .background{
+    background-image: url("img/Flowerbg4.png");
+    height: 1500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    image-rendering: pixelated;
+ }
+ .boxForImage{
+    background-color: rgba(255, 255, 255, 0.579); /* Black w/opacity/see-through */
+    color: black;
+    font-size: 120px;
+    border: 3px solid #f1f1f1;
+    position: absolute;
+    top: 30%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    width: 80%;
+    padding: 0px;
+    text-align: center;
+    font-family: welcome ;
+ }
+ .tab {
+    overflow: hidden;
+    border: 1px solid #ccc;
+    background-color: #f1f1f1;
+    
+}
+
+.tablinks{
+    background-color: #ffecec;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.tablinks2{
+    background-color: #c9dedb;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 17px;
+    text-decoration: none;
+}
+.tablinks:hover {
+    background-color: #ff9aa2;
+    color: black;
+}
+
+.tabcontent {
+    position: relative;
+    display: none;
+    top: 30%; /* Place the tab content just below the tab links */
+    width: 85%;
+    left:10%;
+    word-wrap: break-word;
+    
+
+}
+.tabcontent:target {
+    display: block;
+}
+
+.containerForTab {
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%; 
+}
+
+.titleForCode a{
+    font-size:60px;
+    padding-top:20px;
+   font-family: Signatra;
+
+   color: black;
+   
+  }
+ 
+
+ 
+
+#lab4 {
+    background-color: #fbbcae;
+
+}
+
+#lab5 {
+    background-color: #e7e4c1;
+}
+#lab6{
+  background-color: #8cbbae;  
+  color: white;
+}
+#lab7{
+    background-color: #ff9aa2;
+}
+#SMP{
+    background-color: #8564b7;
+}
+
+
+    #sideNav a{
+        position:fixed;
+        left: -190px;
+        transition:0.3s;
+        padding:15px;
+        width:200px;
+        text-decoration:none;
+        color:white;
+        border-radius:0 5px 5px 0;
+        font-family: Nova;
+        font-weight: bolder;
+        z-index: 2;
+    }
+    #sideNav a:hover{
+        left:0;
+    }
+    #home{
+        top: 130px;
+        background-color:#ff9aa2;
+        border: solid 5px white;
+
+    }
+    #aboutMe{
+        top:200px;
+        background-color:#ffb7b3;
+        border: solid 5px white;
+    }
+    
+
+    #educationalAchievements{
+        top:270px ;
+        background-color:#ffdac1;
+        border: solid 5px white;
+
+    }
+
+    #sportsAchievements{
+        top:380px ;
+        background-color:#c9e4de;
+        border: solid 5px white;
+ 
+    }
+
+    #projectsOnGithub{
+        top:450px ;
+        background-color:#b5ead7;
+        border: solid 5px white;
+   
+    }
+    #contactMe{
+        top:520px ;
+        background-color:#c7ceea;
+        border: solid 5px white;
+ 
+    }
+    #summary{
+        top:590px ;
+        background-color:#f49dd7;
+        border: solid 5px white;
+    
+       }
+   
+
+    @media screen and (max-width: 768px) {
+        .title a {
+            font-size: 50px;
+            
+        }
+    }
+    
+    @media screen and (max-width: 480px) {
+        .title a {
+            font-size: 40px;
+         
+    }
+}
+      
+    
+    @media screen and (max-width: 320px) {
+
+        .title a {
+            font-size: 30px;
+   
+        }
+    }

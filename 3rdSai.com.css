@@ -1,0 +1,265 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: welcome;
+    src: url("fonts/Welcome.ttf");
+}
+
+@font-face {
+    font-family: Narnia;
+    src: url("fonts/Narnia.ttf");
+}
+
+@font-face {
+    font-family: Nova;
+    src: url("fonts/Nova.ttf");
+}
+
+@font-face {
+    font-family: Signatra;
+    src: url("fonts/Signatra.ttf");
+}
+
+
+.title a {
+    font-size: 70px;
+    text-decoration: none;
+    font-family: Narnia;
+    
+    position: absolute;
+    color: rgb(4, 105, 4);
+}
+
+.bg1 {
+    background-image: url("img/flowerbg2.png");
+    height: 2100px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    image-rendering: pixelated;
+}
+
+.firstBox {
+    background-color: wheat;
+    top: 50%;
+    left: 50%;
+    right: 50%;
+    font-size: 120px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border: 3px solid black;
+    width: 60%;
+    height: fit-content;
+    text-align: center;
+}
+
+#sideNav a {
+    position: fixed;
+    left: -190px;
+    transition: 0.3s;
+    padding: 15px;
+    width: 200px;
+    text-decoration: none;
+    color: white;
+    border-radius: 0 5px 5px 0;
+    font-family: Nova;
+    font-weight: bolder;
+    z-index: 2;
+}
+
+.tab {
+    overflow: hidden;
+    border: 1px solid #ccc;
+    background-color: #f1f1f1;
+    
+}
+
+.tablinks {
+    background-color: #ffecec;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.tablinks:hover {
+    background-color: #ff9aa2;
+    color: black;
+}
+
+.tabcontent {
+    position: relative;
+    display: none;
+    border: 3px solid #5a1616;
+    top: 35%; /* Place the tab content just below the tab links */
+    width: 85%;
+    left:10%;
+    word-wrap: break-word;
+    
+
+}
+
+.tabcontent:target {
+    display: block;
+}
+
+.containerForTab {
+    position: absolute;
+    top: 70%;
+    left: 0%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%; 
+}
+
+.titleForAchievements{
+    font-size:40px;
+    padding-top:20px;
+   font-family: Signatra;
+   
+  }
+ 
+ .toExtraCurricular ,.toEducational{
+  text-align: right;
+margin-left: 200px;
+  font-size:20px;
+ }
+ 
+ .tableAchievements{
+    border-collapse: collapse;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: fit-content;
+    margin: auto; /* Center the table */
+    padding-bottom: 30px;
+
+   }
+   .tableAchievements th,td{
+    text-align: center;
+    padding: 20px;
+   }
+   .tableAchievements tr:nth-child(even){
+    background-color:rgb(247, 212, 218)
+   }
+   .tableAchievements tr:nth-child(odd){
+    background-color:rgb(157, 181, 231)
+   }
+
+#educationalAchievement {
+    background-color: #b5ead7;
+
+}
+
+#extracurricularAchievements {
+    background-color: #c1e7e3;
+}
+
+#sideNav a:hover {
+    left: 0;
+}
+
+#home{
+    top: 130px;
+    background-color:#ff9aa2;
+    border: solid 5px white;
+
+}
+#aboutMe{
+    top:200px;
+    background-color:#ffb7b3;
+    border: solid 5px white;
+}
+
+
+#educationalAchievements{
+    top:270px ;
+    background-color:#ffdac1;
+    border: solid 5px white;
+
+}
+
+#sportsAchievements{
+    top:380px ;
+    background-color:#c9e4de;
+    border: solid 5px white;
+
+}
+
+#projectsOnGithub{
+    top:450px ;
+    background-color:#b5ead7;
+    border: solid 5px white;
+
+}
+#contactMe{
+    top:520px ;
+    background-color:#c7ceea;
+    border: solid 5px white;
+
+}
+#summary{
+    top:590px ;
+    background-color:#f49dd7;
+    border: solid 5px white;
+
+   }
+
+@media screen and (max-width: 700px) {
+    .firstBox {
+        font-size: 30px;
+    }
+    .tabcontent{
+        font-size: 13px;
+    }
+    .titleForAchievements{
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 1150px) {
+    .title a {
+        font-size: 50px;
+    }
+
+    .firstBox {
+        font-size: 50px;
+    }
+    .tabcontent{
+        font-size: 15px;
+    }
+    .titleForAchievements{
+        font-size: 20px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .title a {
+        font-size: 40px;
+    }
+
+    .firstBox {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .title a {
+        font-size: 30px;
+    }
+
+    .firstBox {
+        font-size: 20px;
+    }
+}
